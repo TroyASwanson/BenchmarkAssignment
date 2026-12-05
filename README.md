@@ -40,7 +40,7 @@ Make one Canvas page per site page. In the Canvas page editor, switch to the HTM
         style="border:0" allowfullscreen></iframe>
 ```
 
-`?embed=1` hides the site's menu, sidebar, and Previous / Next buttons so students use Canvas's own navigation. Each page also asks Canvas to fit the frame to its height; that works in browsers but may not in the Canvas Student app, so the `height` value is a fallback. Test one page in your course first and adjust the height if needed.
+Always end the address with `?embed=1`. It hides the site's menu, sidebar, and Previous / Next buttons so students use Canvas's own Next button, which opens each Canvas page at the top. (Without it, clicking the site's own Next inside the frame changes only the frame, so Canvas stays scrolled down.) In embed view, any link to another site page, such as Module 4's links back to earlier data, opens in a new tab. Each page also asks Canvas to fit the frame to its height; that works in browsers but may not in the Canvas Student app, so the `height` value is a fallback. Test one page in your course first and adjust the height if needed.
 
 ## Editing
 
